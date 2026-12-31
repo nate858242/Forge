@@ -13,4 +13,4 @@ jobs:
       - uses: actions/checkout@v4
       - run: node --check app.mjs && node --check core.mjs && node --check renderer.mjs && node --check sw.js
       - run: node tests.mjs
-      - run: node --check desktop/main.mjs && node --check desktop/preload.cjs && node --check desktop/start.mjs && node --test desktop/provider.test.mjs
+      - run: node --check mobile-ai.mjs && node --test mobile-ai.test.mjs
