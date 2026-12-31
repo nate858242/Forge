@@ -6,3 +6,5 @@
 .ai-connect{border:1px solid #66503b;border-radius:12px;padding:12px;margin:12px 0;background:#211e1d}.ai-connect a{color:var(--accent)}.ai-connect #mobileKey{font-size:16px;margin:9px 0}.ai-connect .message{margin:7px 0}.prompt-studio #mobileCancel[hidden]{display:none}
 
 .prompt-studio #prompt{min-height:170px}.prompt-studio #connectionPanel{margin-top:10px}.prompt-studio #connectionPanel summary{font-size:12px;color:var(--accent)}.prompt-studio #mobileGenerate{font-size:16px;min-height:52px}.prompt-studio #createHint{margin:6px 0 10px}
+
+.generation-progress{margin:8px 0;border-color:#916a45;color:#ffd6ae;overflow-wrap:anywhere}.generation-receipt{padding:12px 15px;background:#202e28;border-bottom:1px solid #46795e;color:#bce9cd;font-size:13px;overflow-wrap:anywhere}.generation-receipt[hidden]{display:none}

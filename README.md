@@ -45,3 +45,6 @@ Tap Create, describe your design, then tap Generate. For the first use, Connect 
 
 ## V1.7 connection fix
 Generate no longer opens the provider sign-in page. Use a dedicated free OpenRouter key in Create → AI connection settings → Save connection. Session storage retains it across refreshes; optional Remember on this device stores it in browser local storage (not encrypted; trusted device only). Disconnect clears saved copies. Safari and installed Home Screen apps can have separate browser storage. The alternative OAuth flow remains explicit and may fail across separate browser contexts. No paid fallback.
+
+## V1.8 generation visibility and import
+Generate displays request, validation and import stages next to the button. A validated model is imported independently of the thumbnail preview. The workspace shows a receipt only after successful import, resets the section/wire view, fits and saves the model. Generation errors are shown in the prompt panel. Added a mobile-size Chromium browser regression test using a mocked free-model response; this is not live provider verification.
