@@ -42,3 +42,6 @@ Open Prompt and connect a free OpenRouter account via PKCE or use a dedicated AP
 
 ## V1.6 Create flow
 Tap Create, describe your design, then tap Generate. For the first use, Connect & generate starts the free-account connection and preserves the prompt across the return. After connecting, tap Generate. Manual geometry tools remain under Shapes. Free provider availability and account authorization apply.
+
+## V1.7 connection fix
+Generate no longer opens the provider sign-in page. Use a dedicated free OpenRouter key in Create → AI connection settings → Save connection. Session storage retains it across refreshes; optional Remember on this device stores it in browser local storage (not encrypted; trusted device only). Disconnect clears saved copies. Safari and installed Home Screen apps can have separate browser storage. The alternative OAuth flow remains explicit and may fail across separate browser contexts. No paid fallback.

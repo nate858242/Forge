@@ -26,3 +26,9 @@ export async function finishFreeConnection(loc,storage,browserHistory,fetcher=fe
  const r=await fetcher(API+'/auth/keys',{...opts,method:'POST',headers:jsonHeaders,body:JSON.stringify({code,code_verifier:saved.verifier,code_challenge_method:'S256'}),signal:AbortSignal.timeout(20000)});
  if(!r.ok)throw Error(errorFor(r.status));const data=await r.json();requireKey(data.key);return data.key
 }
+
+// Session persistence survives a refresh in the same browser context. Persistent storage is opt-in only.
+const KEY='forge-openrouter-key-v17';
+export function restoreConnection(session,local){const key=session.getItem(KEY)||local.getItem(KEY)||'';if(key)requireKey(key);return key}
+export function saveConnection(key,session,local,remember=false){requireKey(key);let ok=false;try{session.setItem(KEY,key);ok=true}catch{}try{if(remember){local.setItem(KEY,key);ok=true}else local.removeItem(KEY)}catch{}return ok}
+export function forgetConnection(session,local){try{session.removeItem(KEY)}finally{local.removeItem(KEY)}}
