@@ -36,3 +36,13 @@ Under Design AI, describe a design, prepare/copy the prompt, open regular ChatGP
 
 ## V1.3 prompt-first studio
 Open PROMPT TO MODEL above the viewport or Prompt in the dock. Write a custom design request, send it to your regular ChatGPT via the clipboard, paste its JSON reply and validate/preview. Approve import to replace the current design (undo available). Quick commands are secondary. Optional installed local Ollama can generate a complete proposal directly, subject to browser permissions; it is not ChatGPT. No paid API. Geometry preview is isometric and sampled for large models; validation is not engineering certification.
+
+## Desktop ChatGPT generation
+FORGE V1.4 includes an experimental local desktop edition for Windows/Linux. It uses the official OpenAI Sign in with ChatGPT DevKit, pinned to commit 0a36fefeb913055c8c7a1a29b63d82b96b2e841a, subject to its noncommercial license. Eligible ChatGPT plan usage is subject to OpenAI account consent, availability and limits. No paid API fallback.
+
+1. Install Git and Node.js 22.12 or later. Download and extract this repository (or clone it).
+2. In the extracted repository folder, run `node desktop/start.mjs`. First launch downloads the official SDK dependencies and Electron, then starts the local application. No manual API key.
+3. Open Prompt → Continue with ChatGPT. Authorize plan usage on the official sign-in page. Choose an available non-Codex GPT model, write your request, press Generate 3D model. Valid proposals are applied automatically if enabled; undo is available. Missing measurements or invalid results leave the current design unchanged.
+4. Manage usage or disconnect from the Prompt panel. Tokens remain in the desktop main process, stored using OS encryption; a secure keyring is required on Linux. The hosted GitHub Pages iPhone app does not use this OAuth flow. Direct sign-in and generation need actual user-device testing; the provider tests mock SDK responses.
+
+Official docs: https://developers.openai.com/cookbook/articles/sign-in-with-chatgpt and https://github.com/openai/sign-in-with-chatgpt-devkit . Do not expose the local app or tokens through a hosted proxy. Geometry limits and engineering verification requirements remain.
