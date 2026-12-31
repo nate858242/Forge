@@ -48,3 +48,6 @@ Generate no longer opens the provider sign-in page. Use a dedicated free OpenRou
 
 ## V1.8 generation visibility and import
 Generate displays request, validation and import stages next to the button. A validated model is imported independently of the thumbnail preview. The workspace shows a receipt only after successful import, resets the section/wire view, fits and saves the model. Generation errors are shown in the prompt panel. Added a mobile-size Chromium browser regression test using a mocked free-model response; this is not live provider verification.
+
+## V1.9 create without unnecessary questions
+New standalone models are the default. The AI chooses reasonable noncritical concept dimensions and records assumptions rather than asking about every feature. Enable Modify existing assembly to include current geometry. Safety-critical and exact-fit information still requires clarification. Duplicate progress messages removed. Browser regression test uses installed Chrome where available, avoiding an unnecessary browser download.

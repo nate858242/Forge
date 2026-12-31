@@ -20,5 +20,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: npm install --no-save --ignore-scripts playwright@1.56.1
-      - run: npx playwright install chromium
-      - run: node browser-test.mjs
+      - run: |
+          CHROME_PATH=$(command -v google-chrome || command -v chromium || true)
+          if [ -z "$CHROME_PATH" ]; then npx playwright install chromium; fi
+          CHROME_PATH="$CHROME_PATH" node browser-test.mjs
