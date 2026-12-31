@@ -1,0 +1,62 @@
+{
+  "name": "Vented enclosure",
+  "parts": [
+    {
+      "id": "8182e878-3033-4b8b-8e59-aff1e6d74b5d",
+      "name": "Lower enclosure",
+      "type": "shell",
+      "p": {
+        "w": 90,
+        "d": 60,
+        "h": 28,
+        "t": 3,
+        "base": 3,
+        "vents": 6
+      },
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#e4a66b",
+      "visible": true
+    },
+    {
+      "id": "805bab33-d33e-46c9-a05b-c1b12b5eeea6",
+      "name": "Removable lid",
+      "type": "box",
+      "p": {
+        "w": 90,
+        "d": 60,
+        "h": 3
+      },
+      "pos": [
+        0,
+        0,
+        29
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#89cbd7",
+      "visible": true
+    }
+  ]
+}

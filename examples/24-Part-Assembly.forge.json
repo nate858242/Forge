@@ -1,0 +1,958 @@
+{
+  "name": "24-part display assembly",
+  "parts": [
+    {
+      "id": "efca123b-0550-4fdb-9486-b746e7e7fb1c",
+      "name": "Lower enclosure",
+      "type": "shell",
+      "p": {
+        "w": 100,
+        "d": 70,
+        "h": 35,
+        "t": 3,
+        "base": 3,
+        "vents": 6
+      },
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#e4a66b",
+      "visible": true,
+      "explode": {
+        "group": "Housing/Base",
+        "stage": 1,
+        "manual": false,
+        "vector": [
+          0,
+          0,
+          1
+        ],
+        "distance": 50
+      }
+    },
+    {
+      "id": "6bc1f245-46eb-4a0d-89ef-dbce0f6295fe",
+      "name": "Removable lid",
+      "type": "box",
+      "p": {
+        "w": 100,
+        "d": 70,
+        "h": 3
+      },
+      "pos": [
+        0,
+        0,
+        36
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#89cbd7",
+      "visible": true,
+      "explode": {
+        "group": "Housing/Lid",
+        "stage": 1,
+        "manual": false,
+        "vector": [
+          0,
+          0,
+          1
+        ],
+        "distance": 50
+      }
+    },
+    {
+      "id": "e78fc6f3-1705-463a-abd4-c1e271396532",
+      "name": "Display plate 1",
+      "type": "plate",
+      "p": {
+        "w": 78,
+        "d": 48,
+        "h": 2,
+        "hole": 3,
+        "margin": 6
+      },
+      "pos": [
+        0,
+        0,
+        6
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#b6a5ec",
+      "visible": true,
+      "explode": {
+        "group": "Interior/Plates",
+        "stage": 2,
+        "manual": false,
+        "vector": [
+          0,
+          0,
+          1
+        ],
+        "distance": 50
+      }
+    },
+    {
+      "id": "5953c845-d36b-4c65-8fa7-72a1f60e0fad",
+      "name": "Display plate 2",
+      "type": "plate",
+      "p": {
+        "w": 78,
+        "d": 48,
+        "h": 2,
+        "hole": 3,
+        "margin": 6
+      },
+      "pos": [
+        0,
+        0,
+        12
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#9ecc91",
+      "visible": true,
+      "explode": {
+        "group": "Interior/Plates",
+        "stage": 2,
+        "manual": false,
+        "vector": [
+          0,
+          0,
+          1
+        ],
+        "distance": 50
+      }
+    },
+    {
+      "id": "005ad646-fd3f-4b4e-8785-89d0f53d41ad",
+      "name": "Display plate 3",
+      "type": "plate",
+      "p": {
+        "w": 78,
+        "d": 48,
+        "h": 2,
+        "hole": 3,
+        "margin": 6
+      },
+      "pos": [
+        0,
+        0,
+        18
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#e8ce80",
+      "visible": true,
+      "explode": {
+        "group": "Interior/Plates",
+        "stage": 2,
+        "manual": false,
+        "vector": [
+          0,
+          0,
+          1
+        ],
+        "distance": 50
+      }
+    },
+    {
+      "id": "7cbfab79-d9b7-4708-ba5f-6e7df4199963",
+      "name": "Display plate 4",
+      "type": "plate",
+      "p": {
+        "w": 78,
+        "d": 48,
+        "h": 2,
+        "hole": 3,
+        "margin": 6
+      },
+      "pos": [
+        0,
+        0,
+        24
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#dd8d9e",
+      "visible": true,
+      "explode": {
+        "group": "Interior/Plates",
+        "stage": 2,
+        "manual": false,
+        "vector": [
+          0,
+          0,
+          1
+        ],
+        "distance": 50
+      }
+    },
+    {
+      "id": "eadd1113-870a-493d-82f5-0f60d0b99950",
+      "name": "Spacer 1",
+      "type": "tube",
+      "p": {
+        "r": 3,
+        "inner": 1.5,
+        "h": 3,
+        "segments": 16
+      },
+      "pos": [
+        -30,
+        -15,
+        4
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#e8ce80",
+      "visible": true,
+      "explode": {
+        "group": "Interior/Spacers/Row 1",
+        "stage": 3,
+        "manual": false,
+        "vector": [
+          0,
+          0,
+          1
+        ],
+        "distance": 50
+      }
+    },
+    {
+      "id": "5bb36b2d-ddd6-44b7-965d-158911b90a39",
+      "name": "Spacer 2",
+      "type": "tube",
+      "p": {
+        "r": 3,
+        "inner": 1.5,
+        "h": 3,
+        "segments": 16
+      },
+      "pos": [
+        -18,
+        -15,
+        12
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#e8ce80",
+      "visible": true,
+      "explode": {
+        "group": "Interior/Spacers/Row 1",
+        "stage": 3,
+        "manual": false,
+        "vector": [
+          0,
+          0,
+          1
+        ],
+        "distance": 50
+      }
+    },
+    {
+      "id": "a0e4a88b-a33a-4b8e-8c1b-3b6c1a2b51a1",
+      "name": "Spacer 3",
+      "type": "tube",
+      "p": {
+        "r": 3,
+        "inner": 1.5,
+        "h": 3,
+        "segments": 16
+      },
+      "pos": [
+        -6,
+        -15,
+        20
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#e8ce80",
+      "visible": true,
+      "explode": {
+        "group": "Interior/Spacers/Row 1",
+        "stage": 3,
+        "manual": false,
+        "vector": [
+          0,
+          0,
+          1
+        ],
+        "distance": 50
+      }
+    },
+    {
+      "id": "4b91d47b-9e12-475b-b366-874274c4c15f",
+      "name": "Spacer 4",
+      "type": "tube",
+      "p": {
+        "r": 3,
+        "inner": 1.5,
+        "h": 3,
+        "segments": 16
+      },
+      "pos": [
+        6,
+        -15,
+        4
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#e8ce80",
+      "visible": true,
+      "explode": {
+        "group": "Interior/Spacers/Row 1",
+        "stage": 3,
+        "manual": false,
+        "vector": [
+          0,
+          0,
+          1
+        ],
+        "distance": 50
+      }
+    },
+    {
+      "id": "6c416968-7569-424d-b264-259242af7c47",
+      "name": "Spacer 5",
+      "type": "tube",
+      "p": {
+        "r": 3,
+        "inner": 1.5,
+        "h": 3,
+        "segments": 16
+      },
+      "pos": [
+        18,
+        -15,
+        12
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#e8ce80",
+      "visible": true,
+      "explode": {
+        "group": "Interior/Spacers/Row 1",
+        "stage": 3,
+        "manual": false,
+        "vector": [
+          0,
+          0,
+          1
+        ],
+        "distance": 50
+      }
+    },
+    {
+      "id": "29c404a3-ff22-46bc-bf7d-fa3584796130",
+      "name": "Spacer 6",
+      "type": "tube",
+      "p": {
+        "r": 3,
+        "inner": 1.5,
+        "h": 3,
+        "segments": 16
+      },
+      "pos": [
+        30,
+        -15,
+        20
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#e8ce80",
+      "visible": true,
+      "explode": {
+        "group": "Interior/Spacers/Row 1",
+        "stage": 3,
+        "manual": false,
+        "vector": [
+          0,
+          0,
+          1
+        ],
+        "distance": 50
+      }
+    },
+    {
+      "id": "79f8704e-4472-4b9a-9591-89ecf5d1ff99",
+      "name": "Spacer 7",
+      "type": "tube",
+      "p": {
+        "r": 3,
+        "inner": 1.5,
+        "h": 3,
+        "segments": 16
+      },
+      "pos": [
+        -30,
+        0,
+        4
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#e8ce80",
+      "visible": true,
+      "explode": {
+        "group": "Interior/Spacers/Row 2",
+        "stage": 3,
+        "manual": false,
+        "vector": [
+          0,
+          0,
+          1
+        ],
+        "distance": 50
+      }
+    },
+    {
+      "id": "21f52ee7-e2c0-4d6d-a4d5-0334263619d4",
+      "name": "Spacer 8",
+      "type": "tube",
+      "p": {
+        "r": 3,
+        "inner": 1.5,
+        "h": 3,
+        "segments": 16
+      },
+      "pos": [
+        -18,
+        0,
+        12
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#e8ce80",
+      "visible": true,
+      "explode": {
+        "group": "Interior/Spacers/Row 2",
+        "stage": 3,
+        "manual": false,
+        "vector": [
+          0,
+          0,
+          1
+        ],
+        "distance": 50
+      }
+    },
+    {
+      "id": "0c5929df-8908-4f36-8676-303affde4515",
+      "name": "Spacer 9",
+      "type": "tube",
+      "p": {
+        "r": 3,
+        "inner": 1.5,
+        "h": 3,
+        "segments": 16
+      },
+      "pos": [
+        -6,
+        0,
+        20
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#e8ce80",
+      "visible": true,
+      "explode": {
+        "group": "Interior/Spacers/Row 2",
+        "stage": 3,
+        "manual": false,
+        "vector": [
+          0,
+          0,
+          1
+        ],
+        "distance": 50
+      }
+    },
+    {
+      "id": "4c777613-ab18-43fa-8cff-73c3b1a9d81e",
+      "name": "Spacer 10",
+      "type": "tube",
+      "p": {
+        "r": 3,
+        "inner": 1.5,
+        "h": 3,
+        "segments": 16
+      },
+      "pos": [
+        6,
+        0,
+        4
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#e8ce80",
+      "visible": true,
+      "explode": {
+        "group": "Interior/Spacers/Row 2",
+        "stage": 3,
+        "manual": false,
+        "vector": [
+          0,
+          0,
+          1
+        ],
+        "distance": 50
+      }
+    },
+    {
+      "id": "3d3fe1fc-fc70-49d7-aa85-22b27005e242",
+      "name": "Spacer 11",
+      "type": "tube",
+      "p": {
+        "r": 3,
+        "inner": 1.5,
+        "h": 3,
+        "segments": 16
+      },
+      "pos": [
+        18,
+        0,
+        12
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#e8ce80",
+      "visible": true,
+      "explode": {
+        "group": "Interior/Spacers/Row 2",
+        "stage": 3,
+        "manual": false,
+        "vector": [
+          0,
+          0,
+          1
+        ],
+        "distance": 50
+      }
+    },
+    {
+      "id": "dbe5bdb6-b2ce-47bb-a7d7-0f24b623d64a",
+      "name": "Spacer 12",
+      "type": "tube",
+      "p": {
+        "r": 3,
+        "inner": 1.5,
+        "h": 3,
+        "segments": 16
+      },
+      "pos": [
+        30,
+        0,
+        20
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#e8ce80",
+      "visible": true,
+      "explode": {
+        "group": "Interior/Spacers/Row 2",
+        "stage": 3,
+        "manual": false,
+        "vector": [
+          0,
+          0,
+          1
+        ],
+        "distance": 50
+      }
+    },
+    {
+      "id": "d770f444-e618-4e47-8cbd-b744f345a7eb",
+      "name": "Spacer 13",
+      "type": "tube",
+      "p": {
+        "r": 3,
+        "inner": 1.5,
+        "h": 3,
+        "segments": 16
+      },
+      "pos": [
+        -30,
+        15,
+        4
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#e8ce80",
+      "visible": true,
+      "explode": {
+        "group": "Interior/Spacers/Row 3",
+        "stage": 3,
+        "manual": false,
+        "vector": [
+          0,
+          0,
+          1
+        ],
+        "distance": 50
+      }
+    },
+    {
+      "id": "c5d0ea7e-9808-44ec-8822-25caead93507",
+      "name": "Spacer 14",
+      "type": "tube",
+      "p": {
+        "r": 3,
+        "inner": 1.5,
+        "h": 3,
+        "segments": 16
+      },
+      "pos": [
+        -18,
+        15,
+        12
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#e8ce80",
+      "visible": true,
+      "explode": {
+        "group": "Interior/Spacers/Row 3",
+        "stage": 3,
+        "manual": false,
+        "vector": [
+          0,
+          0,
+          1
+        ],
+        "distance": 50
+      }
+    },
+    {
+      "id": "565795f8-b867-46b8-bd13-d3164c9d6dcb",
+      "name": "Spacer 15",
+      "type": "tube",
+      "p": {
+        "r": 3,
+        "inner": 1.5,
+        "h": 3,
+        "segments": 16
+      },
+      "pos": [
+        -6,
+        15,
+        20
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#e8ce80",
+      "visible": true,
+      "explode": {
+        "group": "Interior/Spacers/Row 3",
+        "stage": 3,
+        "manual": false,
+        "vector": [
+          0,
+          0,
+          1
+        ],
+        "distance": 50
+      }
+    },
+    {
+      "id": "9eba7d00-c903-4798-bb8a-2c40f0575ffd",
+      "name": "Spacer 16",
+      "type": "tube",
+      "p": {
+        "r": 3,
+        "inner": 1.5,
+        "h": 3,
+        "segments": 16
+      },
+      "pos": [
+        6,
+        15,
+        4
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#e8ce80",
+      "visible": true,
+      "explode": {
+        "group": "Interior/Spacers/Row 3",
+        "stage": 3,
+        "manual": false,
+        "vector": [
+          0,
+          0,
+          1
+        ],
+        "distance": 50
+      }
+    },
+    {
+      "id": "11533f07-d3aa-4081-930b-d23b50374de0",
+      "name": "Spacer 17",
+      "type": "tube",
+      "p": {
+        "r": 3,
+        "inner": 1.5,
+        "h": 3,
+        "segments": 16
+      },
+      "pos": [
+        18,
+        15,
+        12
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#e8ce80",
+      "visible": true,
+      "explode": {
+        "group": "Interior/Spacers/Row 3",
+        "stage": 3,
+        "manual": false,
+        "vector": [
+          0,
+          0,
+          1
+        ],
+        "distance": 50
+      }
+    },
+    {
+      "id": "aeb1d9d6-9c13-4f59-8a81-8218be5461dd",
+      "name": "Spacer 18",
+      "type": "tube",
+      "p": {
+        "r": 3,
+        "inner": 1.5,
+        "h": 3,
+        "segments": 16
+      },
+      "pos": [
+        30,
+        15,
+        20
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#e8ce80",
+      "visible": true,
+      "explode": {
+        "group": "Interior/Spacers/Row 3",
+        "stage": 3,
+        "manual": false,
+        "vector": [
+          0,
+          0,
+          1
+        ],
+        "distance": 50
+      }
+    }
+  ],
+  "explosion": {
+    "mode": "hierarchical",
+    "axis": "z",
+    "gap": 12,
+    "spread": 1,
+    "groupGap": 25,
+    "scope": "",
+    "staged": true,
+    "labels": true,
+    "leaders": true,
+    "seconds": 5
+  }
+}

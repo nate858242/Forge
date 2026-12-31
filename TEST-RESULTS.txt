@@ -1,0 +1,77 @@
+PASS box closed nondegenerate outward mesh
+PASS cylinder closed nondegenerate outward mesh
+PASS tube closed nondegenerate outward mesh
+PASS cone closed nondegenerate outward mesh
+PASS sphere closed nondegenerate outward mesh
+PASS shell closed nondegenerate outward mesh
+PASS plate closed nondegenerate outward mesh
+PASS bracket closed nondegenerate outward mesh
+PASS box volume and area
+PASS tube bore volume within 1%
+PASS vented shell closed with lower volume
+PASS cone point cap closed
+PASS transforms scale volume and preserve translation
+PASS exact box union
+PASS exact box difference
+PASS exact box intersection
+PASS rotated box Boolean rejected
+PASS empty intersection rejected
+PASS binary STL exact coordinate round trip
+PASS ASCII STL import
+PASS invalid STL rejected
+PASS exploded view offsets nonzero without modifying project
+PASS template enclosure
+PASS template raspberry
+PASS template stand
+PASS template organizer
+PASS template washer
+PASS template bracket
+PASS template mount
+PASS template stack
+PASS template planter
+PASS template box
+PASS template cylinder
+PASS template sphere
+PASS template cone
+PASS template tube
+PASS prompt creates dimensioned enclosure
+PASS prompt edits thickness
+PASS prompt accepts resize
+PASS prompt unsupported command handled
+PASS duplicate project IDs normalized
+PASS invalid project mesh rejected
+PASS invalid tiny plate bounded
+PASS all literal app DOM IDs exist
+PASS project default STL generation
+45 test cases passed.
+PASS auto layout 2 mixed-size parts: full AABB separation
+PASS linear layout 2 mixed-size parts: full AABB separation
+PASS radial layout 2 mixed-size parts: full AABB separation
+PASS hierarchical layout 2 mixed-size parts: full AABB separation
+PASS auto layout 12 mixed-size parts: full AABB separation
+PASS linear layout 12 mixed-size parts: full AABB separation
+PASS radial layout 12 mixed-size parts: full AABB separation
+PASS hierarchical layout 12 mixed-size parts: full AABB separation
+PASS auto layout 24 mixed-size parts: full AABB separation
+PASS linear layout 24 mixed-size parts: full AABB separation
+PASS radial layout 24 mixed-size parts: full AABB separation
+PASS hierarchical layout 24 mixed-size parts: full AABB separation
+PASS auto layout 80 mixed-size parts: full AABB separation
+PASS linear layout 80 mixed-size parts: full AABB separation
+PASS radial layout 80 mixed-size parts: full AABB separation
+PASS hierarchical layout 80 mixed-size parts: full AABB separation
+PASS 80-part span grows beyond 12-part span
+PASS 8x spread extends layout
+PASS nested scope leaves unrelated parts assembled
+PASS stage timeline moves early groups before late groups
+PASS manual vector exact millimeters; unconfigured part stays put
+PASS manual override reports overlaps rather than guarantees
+PASS hidden part omitted from layout and still listed in BOM
+PASS explosion plan cached world bounds matches uncached
+PASS settings and per-part metadata survive project round trip
+PASS legacy null metadata and invalid settings safely normalize
+PASS export geometry remains assembled during explode
+PASS BOM number and spreadsheet formula sanitization
+PASS empty and single automatic part stable
+TOTAL 74 checks passed
+14 ChatGPT bridge validation assertions passed
