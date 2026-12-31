@@ -51,3 +51,6 @@ Generate displays request, validation and import stages next to the button. A va
 
 ## V1.9 create without unnecessary questions
 New standalone models are the default. The AI chooses reasonable noncritical concept dimensions and records assumptions rather than asking about every feature. Enable Modify existing assembly to include current geometry. Safety-critical and exact-fit information still requires clarification. Duplicate progress messages removed. Browser regression test uses installed Chrome where available, avoiding an unnecessary browser download.
+
+## V2.0 direct local cup and AI diagnostics
+The exact simple plain cup prompt is generated offline by a real parametric hollow cup primitive, with editable radius, height, wall and bottom thickness. It is explicitly marked Local CAD, not AI. Custom requests still use free AI; output limits, empty responses and provider refusals are distinguished. No paid model fallback. Geometry tests check closed topology and browser tests check the direct cup import without a provider call. Cup is a concept, not certified for food use.

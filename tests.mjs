@@ -55,3 +55,6 @@ assert.throws(()=>bridgeDesign(encode({...proposal,schema:'wrong'})));
 assert.throws(()=>bridgeDesign(encode({...proposal,parts:Array(81).fill(bp)})));
 assert.throws(()=>bridgeDesign('not json'));
 console.log('14 ChatGPT bridge validation assertions passed');
+
+import {localCupDesign} from './core.mjs';
+check('plain cup prompt produces one manifold hollow body',()=>{const v=localCupDesign('Make me a cup');assert.equal(v.design.parts[0].type,'cup');const m=v.checks[0];assert.deepEqual(m.size,[84,84,100]);assert.equal(m.boundary,0);assert.equal(m.nonmanifold,0);assert.equal(m.degenerate,0);approx(m.volume,Math.PI*(42**2*100-39**2*95),700);assert.equal(localCupDesign('make a cup with a lid'),null);assert.equal(localCupDesign('make a weapon'),null)});
