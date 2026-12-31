@@ -39,3 +39,6 @@ Open PROMPT TO MODEL above the viewport or Prompt in the dock. Write a custom de
 
 ## V1.5 iPhone-first direct AI
 Open Prompt and connect a free OpenRouter account via PKCE or use a dedicated API key. No computer, paid API fallback, or ChatGPT clipboard exchange. FORGE sends only explicit design requests to the fixed `openrouter/free` router. The key is held in memory and is lost after reload; revoke keys in OpenRouter. No paid plugins or paid models are requested. Free rate limits apply. Actual provider sign-in and generation need user-device testing; mock tests do not establish live inference. Geometry validation remains bounded by supported parametric primitives, not unrestricted CAD. Automatic import is disabled if imported meshes are present; manual replacement requires approval.
+
+## V1.6 Create flow
+Tap Create, describe your design, then tap Generate. For the first use, Connect & generate starts the free-account connection and preserves the prompt across the return. After connecting, tap Generate. Manual geometry tools remain under Shapes. Free provider availability and account authorization apply.
