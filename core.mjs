@@ -66,7 +66,7 @@ export function bridgeDesign(raw){
   if(q.explode&&((typeof q.explode.group!=="string")||q.explode.group.length>163||!Number.isInteger(q.explode.stage)||q.explode.stage<1||q.explode.stage>8))fail("invalid assembly group or stage");
   return cleanPart({type:q.type,p:q.p,name:q.name,pos:q.pos,rot:q.rot,scale:q.scale,color:q.color,visible:true,explode:q.explode});
  });
- const design=cleanProject({name:p.name,parts,explosion:{mode:"auto"}}), checks=design.parts.map(q=>({name:q.name,...metrics(worldMesh(q),true)}));
+ const design=cleanProject({name:p.name,parts,explosion:{mode:"auto"}});let triangles=0;const checks=design.parts.map(q=>{const mesh=worldMesh(q);triangles+=mesh.length/9;if(triangles>200000)throw Error("Proposal exceeds 200,000 triangles.");return {name:q.name,...metrics(mesh,true)}});
  if(checks.some(c=>!Number.isFinite(c.volume)||c.volume<=0||c.degenerate>0||c.boundary>0||c.nonmanifold>0))throw Error("Proposal contains invalid or open geometry.");
  return {design,checks,assumptions:Array.isArray(p.assumptions)?p.assumptions.filter(x=>typeof x==="string").slice(0,12).map(x=>x.slice(0,400)):[]};
 }

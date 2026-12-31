@@ -33,3 +33,6 @@ No external JavaScript dependencies or paid APIs in core FORGE. Local Ollama is 
 
 ## 1.2 — ChatGPT design bridge
 Under Design AI, describe a design, prepare/copy the prompt, open regular ChatGPT, paste it, then paste its JSON reply into FORGE. Validate and confirm before replacing the assembly. The bridge only imports supported editable primitives, checks numeric parameters, bounds, mesh quality and part limits; no code execution. No API key, subscription upgrade, or direct account authentication. Actual design quality and physical fit still require human review.
+
+## V1.3 prompt-first studio
+Open PROMPT TO MODEL above the viewport or Prompt in the dock. Write a custom design request, send it to your regular ChatGPT via the clipboard, paste its JSON reply and validate/preview. Approve import to replace the current design (undo available). Quick commands are secondary. Optional installed local Ollama can generate a complete proposal directly, subject to browser permissions; it is not ChatGPT. No paid API. Geometry preview is isometric and sampled for large models; validation is not engineering certification.

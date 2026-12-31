@@ -1,0 +1,15 @@
+name: FORGE verification
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - run: node --check app.mjs && node --check core.mjs && node --check renderer.mjs && node --check sw.js
+      - run: node tests.mjs
